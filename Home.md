@@ -40,7 +40,7 @@ cd telegram-librenms-bot
 
 ## ✏️ 4. Configura lo script
 
-Apri il file `TelegramBot_v0.2.php` e modifica le seguenti righe:
+Apri il file `config.php` e modifica le seguenti righe:
 
 ```php
 $botToken = 'INSERISCI_TOKEN_BOT';
